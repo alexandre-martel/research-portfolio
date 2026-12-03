@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Alexandre Martel</title>
+    <meta name="author" content="Alexandre Martel">
+    <meta name="description" content="Alexandre Martel: master's student at École Polytechnique working on reinforcement learning and robot learning, applying to PhD programs for Fall 2027.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Alexandre Martel">
+    <meta property="og:description" content="Master's student at École Polytechnique working on reinforcement learning and robot learning.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;display=swap">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Alexandre Martel</h1>
+          <p>
+            I am a master's student in Applied Mathematics and Data Science at <a href="https://www.polytechnique.edu/">École Polytechnique</a>, majoring in reinforcement learning.
+            I previously studied applied mathematics and artificial intelligence at <a href="https://centralelille.fr/">École Centrale de Lille</a>, and in parallel completed an MSc in probability and statistics at the <a href="https://www.univ-lille.fr/">University of Lille</a>.
+          </p>
+          <p>
+            I have worked on deep reinforcement learning for public transport at <a href="https://www.univ-gustave-eiffel.fr/">Université Gustave Eiffel</a>, on cooperative multi-agent reinforcement learning at <a href="https://www.tohoku.ac.jp/en/">Tohoku University</a>, and on Bayesian and neural SDEs for my master's thesis.
+            I currently work on robot learning as a freelance RL engineer at <a href="https://roboteur.de/">Roboteur</a>, where I distill reinforcement learning teachers into vision-language-action policies.
+            I am also a research engineer on serving compressed LLMs, in collaboration with <a href="https://aip.riken.jp/">RIKEN AIP</a>.
+          </p>
+          <p class="seeking">
+            <strong>I am applying to PhD programs</strong> in reinforcement learning and its applications to robotics and large language models, to start in Fall 2027.
+          </p>
+          <p class="bio-links">
+            <a href="mailto:alexandre.martel@polytechnique.edu">Email</a> &nbsp;/&nbsp;
+            <a href="data/Alexandre-Martel-CV.pdf">CV</a> &nbsp;/&nbsp;
+            <a href="https://github.com/alexandre-martel">GitHub</a> &nbsp;/&nbsp;
+            <a href="https://www.linkedin.com/in/alexandre-martel-/">LinkedIn</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <img src="images/alexandre-martel.jpg" alt="Alexandre Martel" width="480" height="480">
+        </div>
+      </header>
+
+      <section class="section-header">
+        <h2>Research</h2>
+        <p>
+          I'm interested in reinforcement learning and sequential decision-making: learning from off-policy data, cooperation between many agents, transferring what RL agents learn in simulation to robot policies, and reinforcement learning for large language models.
+          In my research I have applied these ideas to public transport networks; in industry, I apply them to robot learning in simulation.
+        </p>
+      </section>
+
+      <section class="papers">
+
+      <article class="paper">
+        <div class="paper-media">
+          <img src="images/bus_allocation.svg" alt="Schematic of a bus being reallocated from one line to a stop with a demand surge" width="160" height="160">
+        </div>
+        <div class="paper-info">
+          <span class="papertitle">Dynamic Multi-Line Bus Allocation Under Demand Surges in Multi-Modal Environments: A Deep Reinforcement Learning Approach</span>
+          <div class="paper-authors"><strong>Alexandre Martel</strong>, Rim Slama-Salmi, Angelo Furno</div>
+          <div class="paper-venue"><span class="review-status">Under review</span> at <em>Transportation Research Part C: Emerging Technologies</em></div>
+          <div class="paper-meta">Université Gustave Eiffel, 2025 – present</div>
+          <p class="paper-desc">
+            We use off-policy deep reinforcement learning to dynamically reallocate a bus fleet across several lines when demand surges, in a transport network shared with other modes.
+          </p>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-media">
+          <img src="images/sde_calibration.svg" alt="Simulated sample paths of a stochastic differential equation and their terminal distribution" width="160" height="160">
+        </div>
+        <div class="paper-info">
+          <span class="papertitle">Robust Bayesian Joint SPX/VIX Neural SLV Calibration</span>
+          <div class="paper-authors"><strong>Alexandre Martel</strong>, advised by Olivier Pradère (<a href="https://www.lexifi.com/">LexiFi</a>) and Ciprian Tudor (University of Lille)</div>
+          <div class="paper-venue"><em>Master's thesis</em>, University of Lille and LexiFi, 2026 &nbsp;<span class="award">Best Research Thesis of the cohort</span></div>
+          <div class="paper-links">Thesis available upon request (LexiFi data redacted)</div>
+          <p class="paper-desc">
+            A neural stochastic-local-volatility model calibrated jointly to the S&amp;P 500 and VIX markets in a Bayesian way: the network weights are sampled from a posterior with preconditioned Langevin dynamics, which gives a distribution of arbitrage-free models whose spread measures the calibration uncertainty.
+          </p>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-media">
+          <img src="images/marl.svg" alt="Grid world with two teams of agents and target tiles" width="160" height="160">
+        </div>
+        <div class="paper-info">
+          <span class="papertitle">Cooperative Multi-Agent Reinforcement Learning</span>
+          <div class="paper-authors">Research semester at <a href="https://www.tohoku.ac.jp/en/">Tohoku University</a>, Yamada Laboratory, Sendai, Japan</div>
+          <div class="paper-meta">Advised by Michael Zeilewsky, March – August 2025</div>
+          <p class="paper-desc">
+            Six months in Japan working on cooperation in multi-agent reinforcement learning.
+            I trained a swarm of RL agents for a multi-agent competition in the style of <a href="https://www.kaggle.com/competitions/lux-ai-season-3">Lux AI Season 3</a>.
+          </p>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-media">
+          <img src="images/crowd_ca.svg" alt="Cellular automaton of a crowd gathering in front of an exit" width="160" height="160">
+        </div>
+        <div class="paper-info">
+          <span class="papertitle">Cellular Automata for Crowd Dynamics</span>
+          <div class="paper-authors">Undergraduate research project (TIPE), Lycée Charlemagne, Paris</div>
+          <div class="paper-meta">Advised by Alexandre Nicolas (<a href="https://www.cnrs.fr/en">CNRS</a>), 2021 – 2023</div>
+          <p class="paper-desc">
+            Modeled pedestrian crowds with cellular automata, and measured real pedestrian congestion during the Fête des Lumières in Lyon with a CNRS measurement setup.
+          </p>
+        </div>
+      </article>
+
+      </section>
+
+      <section class="section-header">
+        <h2>Industry Projects</h2>
+        <p>
+          Applied research carried out as an engineer for companies. This work is not intended for publication.
+        </p>
+      </section>
+
+      <section class="papers">
+
+      <article class="paper">
+        <div class="paper-media">
+          <img src="images/tensor_compression.svg" alt="Block tensor-train and block tensor-ring decompositions" width="160" height="160">
+        </div>
+        <div class="paper-info">
+          <span class="papertitle">Serving Tensor-Network-Compressed LLMs</span>
+          <div class="paper-authors">LLM inference research engineer at Less Compute, with the Tensor Learning Team (Qibin Zhao) at <a href="https://aip.riken.jp/">RIKEN AIP</a></div>
+          <div class="paper-meta">Oct 2026 – present</div>
+          <div class="paper-links">Proprietary: code and data are not public. Happy to discuss on request.</div>
+          <p class="paper-desc">
+            RIKEN AIP compresses LLMs with block tensor-train and block tensor-ring decompositions.
+            I studied these decompositions and work mainly on the serving side, adapting CUDA kernels so that the compressed models run efficiently.
+          </p>
+        </div>
+      </article>
+
+      <article class="paper">
+        <div class="paper-media">
+          <img src="images/robot_distillation.svg" alt="Robot arm reaching a cube, with an RL teacher policy distilled into a VLA student policy" width="160" height="160">
+        </div>
+        <div class="paper-info">
+          <span class="papertitle">Robot Learning: RL Teachers and Vision-Language-Action Distillation</span>
+          <div class="paper-authors">Freelance RL engineer at <a href="https://roboteur.de/">Roboteur</a>, supervised by Andreas Koft</div>
+          <div class="paper-meta">Aug 2026 – present</div>
+          <div class="paper-links">Proprietary: code and data are not public. Happy to discuss on request.</div>
+          <p class="paper-desc">
+            Training reinforcement learning teacher policies for robots in simulation (SAPIEN/ManiSkill) and distilling them into a vision-language-action (VLA) student policy, with interactive imitation methods such as DAgger.
+          </p>
+        </div>
+      </article>
+
+      </section>
+
+      <section class="section-header">
+        <h2>Miscellanea</h2>
+      </section>
+
+      <section class="misc">
+
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #edd892;">
+            <h2>Education</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+          <div>
+            <a href="https://www.polytechnique.edu/">École Polytechnique</a>, MSc in Applied Mathematics and Data Science <span class="when">· 2026 – present</span>
+            <span class="detail">Major in reinforcement learning. Coursework: MCMC, online and sequential learning (multi-armed bandits), reinforcement learning, stochastic approximation.</span>
+          </div>
+          <div>
+            <a href="https://www.univ-lille.fr/">University of Lille</a>, MSc in Probability and Statistics <span class="when">· 2025 – 2026</span>
+            <span class="detail">Itô calculus, Monte Carlo methods, Bayesian statistics. Master's thesis on joint SPX/VIX calibration with LexiFi.</span>
+          </div>
+          <div>
+            <a href="https://centralelille.fr/">École Centrale de Lille</a>, MSc in Applied Mathematics and Artificial Intelligence <span class="when">· 2023 – 2026</span>
+            <span class="detail">Probability and statistics, convex optimization, machine learning theory, deep learning, reinforcement learning.</span>
+          </div>
+          <div>
+            Lycée Charlemagne, Paris, Classes préparatoires in mathematics and physics <span class="when">· 2021 – 2023</span>
+            <span class="detail">Two-year intensive program preparing for the national entrance exams to the Grandes Écoles.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #aaba9e;">
+            <h2>Experience</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+          <div>
+            LLM Inference Research Engineer, Less Compute (remote, Singapore) <span class="when">· Oct 2026 – present</span>
+            <span class="detail">Serving LLMs compressed with block tensor-train and tensor-ring decompositions (adapting CUDA kernels), in collaboration with the Tensor Learning Team (Qibin Zhao) at <a href="https://aip.riken.jp/">RIKEN AIP</a>.</span>
+          </div>
+          <div>
+            RL Engineer (freelance), <a href="https://roboteur.de/">Roboteur</a> (remote, Germany) <span class="when">· Aug 2026 – present</span>
+            <span class="detail">Training RL teacher policies in simulation (SAPIEN/ManiSkill) and distilling them into vision-language-action (VLA) policies; designing the observation and action interfaces shared by VLA and RL policies, and generating synthetic training and evaluation data from physics simulation. Supervised by Andreas Koft.</span>
+          </div>
+          <div>
+            AI Engineer, R&amp;D, Equans (Bouygues group), Paris <span class="when">· Sep 2025 – Oct 2026</span>
+            <span class="detail">Led internal projects for 80,000 employees, including a small language model serving engine and a real-time computer vision system detecting weld defects in boilers and nuclear reactors. <a href="https://zenodo.org/records/22831271">technical report</a></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #fcb97d;">
+            <h2>Teaching</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+          <div>
+            Teaching Assistant, <a href="https://www.ensae.fr/">ENSAE Paris</a>, Institut Polytechnique de Paris <span class="when">· Sep 2026 – present</span>
+            <span class="detail">Introduction to Python and Computer Science; Python for Data Science (BSc in Statistics).</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #c6b89e;">
+            <h2>Honors</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+          <div>
+            1st Place, PyTorch &times; GPU MODE Hackathon <span class="when">· 2026</span>
+            <span class="detail">LLM training and GPU optimization on a B300 cluster.</span>
+          </div>
+          <div>
+            Best Research Thesis of the cohort, MSc in Probability and Statistics, University of Lille <span class="when">· 2026</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #b7c9d6;">
+            <h2>Service</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+          <div>
+            Regional organizer (Northern France), <a href="https://tfjm.org/">TFJM²</a>, French Tournament of Young Mathematicians <span class="when">· 2025 – 2026</span>
+            <span class="detail">A research-style competition where high-school students work on open problems and defend their solutions in scientific debates.</span>
+          </div>
+          <div>
+            Student representative, Board of Directors, Centrale Lille Institut <span class="when">· 2023 – 2025</span>
+          </div>
+        </div>
+      </div>
+
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Layout adapted from <a href="https://github.com/jonbarron/website">Jon Barron's website</a>. Last updated December 2026.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>

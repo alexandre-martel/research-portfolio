@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<rect x="0.5" y="0.5" width="159" height="159" fill="#FAF8F4" stroke="#E4E1DA"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1772D0"/></marker></defs>
+<polyline points="112.0,10.0 112.0,150.0" fill="none" stroke="#53565A" stroke-width="5" stroke-dasharray="7 4" opacity="0.55"/>
+<polyline points="12.0,34.0 48.0,34.0 76.0,58.0 148.0,58.0" fill="none" stroke="#3A7D5C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="12.0,128.0 46.0,128.0 74.0,102.0 148.0,102.0" fill="none" stroke="#8A6FB0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="34.0,150.0 34.0,84.0 148.0,84.0" fill="none" stroke="#E08A2C" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="112" cy="102" r="22" fill="#1772D0" opacity="0.1"/>
+<circle cx="112" cy="102" r="15" fill="#1772D0" opacity="0.18"/>
+<circle cx="113.0" cy="115.5" r="1.6" fill="#1772D0"/>
+<circle cx="102.3" cy="112.4" r="1.6" fill="#1772D0"/>
+<circle cx="106.5" cy="96.5" r="1.6" fill="#1772D0"/>
+<circle cx="129.0" cy="103.4" r="1.6" fill="#1772D0"/>
+<circle cx="111.4" cy="111.8" r="1.6" fill="#1772D0"/>
+<circle cx="124.6" cy="101.7" r="1.6" fill="#1772D0"/>
+<circle cx="118.6" cy="91.1" r="1.6" fill="#1772D0"/>
+<circle cx="106.3" cy="95.2" r="1.6" fill="#1772D0"/>
+<circle cx="100.5" cy="88.9" r="1.6" fill="#1772D0"/>
+<circle cx="96.3" cy="99.7" r="1.6" fill="#1772D0"/>
+<circle cx="108.3" cy="95.2" r="1.6" fill="#1772D0"/>
+<circle cx="112.7" cy="87.9" r="1.6" fill="#1772D0"/>
+<circle cx="109.7" cy="109.0" r="1.6" fill="#1772D0"/>
+<circle cx="120.4" cy="92.5" r="1.6" fill="#1772D0"/>
+<circle cx="108.6" cy="84.8" r="1.6" fill="#1772D0"/>
+<circle cx="108.0" cy="84.4" r="1.6" fill="#1772D0"/>
+<circle cx="12" cy="34" r="3.6" fill="#fff" stroke="#53565A" stroke-width="1.6"/>
+<circle cx="48" cy="34" r="3.6" fill="#fff" stroke="#53565A" stroke-width="1.6"/>
+<circle cx="112" cy="58" r="3.6" fill="#fff" stroke="#53565A" stroke-width="1.6"/>
+<circle cx="148" cy="58" r="3.6" fill="#fff" stroke="#53565A" stroke-width="1.6"/>
+<circle cx="12" cy="128" r="3.6" fill="#fff" stroke="#53565A" stroke-width="1.6"/>
+<circle cx="46" cy="128" r="3.6" fill="#fff" stroke="#53565A" stroke-width="1.6"/>
+<circle cx="148" cy="102" r="3.6" fill="#fff" stroke="#53565A" stroke-width="1.6"/>
+<circle cx="34" cy="150" r="3.6" fill="#fff" stroke="#53565A" stroke-width="1.6"/>
+<circle cx="34" cy="84" r="3.6" fill="#fff" stroke="#53565A" stroke-width="1.6"/>
+<circle cx="112" cy="84" r="3.6" fill="#fff" stroke="#53565A" stroke-width="1.6"/>
+<circle cx="148" cy="84" r="3.6" fill="#fff" stroke="#53565A" stroke-width="1.6"/>
+<circle cx="112" cy="102" r="3.6" fill="#fff" stroke="#53565A" stroke-width="1.6"/>
+<rect x="23" y="29.5" width="14" height="9" rx="2" fill="#3A7D5C" stroke="#fff" stroke-width="1.2"/>
+<rect x="127" y="53.5" width="14" height="9" rx="2" fill="#3A7D5C" stroke="#fff" stroke-width="1.2"/>
+<rect x="21" y="123.5" width="14" height="9" rx="2" fill="#8A6FB0" stroke="#fff" stroke-width="1.2"/>
+<rect x="63" y="79.5" width="14" height="9" rx="2" fill="#E08A2C" stroke="#fff" stroke-width="1.2"/>
+<path d="M140,63 Q146,86 122,98" fill="none" stroke="#1772D0" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+</svg>

@@ -1,0 +1,302 @@
+/* ==========================================================================
+   Layout and colors adapted from Jon Barron's academic website
+   (https://github.com/jonbarron/website).
+
+   Colors:
+     --accent        #1772D0  Links only.
+     --accent-hover  #F09228  Hover/focus state for links.
+     --highlight-bg  #FFFFD0  "Applying to PhD programs" box.
+     --text-muted    #555555  Separators, footer, metadata chrome.
+
+   Fonts: Source Serif 4 (name, headings, paper titles), Source Sans 3 (body).
+   ========================================================================== */
+
+:root {
+  --bg: #ffffff;
+  --border: #e4e4e0;
+  --text: #1a1a1a;
+  --text-muted: #555555;
+  --accent: #1772d0;
+  --accent-hover: #f09228;
+  --highlight-bg: #ffffd0;
+  --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Source Sans 3', 'Source Sans Pro', Helvetica, Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.35;
+  border-top: 5px solid var(--accent);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:focus,
+a:hover {
+  color: var(--accent-hover);
+  text-decoration: none;
+}
+
+h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 23px;
+}
+
+.page {
+  width: 100%;
+  max-width: 816px;
+  margin: 0 auto;
+  padding: 8px;
+}
+
+/* ---------------------------------------------------------------- header */
+
+.bio {
+  display: flex;
+  align-items: center;
+}
+
+.bio-text {
+  width: 63%;
+  padding: 2.5%;
+}
+
+.bio-photo {
+  width: 37%;
+  padding: 2.5%;
+}
+
+.bio-photo img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.name {
+  padding-top: 20px;
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: 34px;
+  text-align: center;
+}
+
+.bio-links {
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.seeking {
+  padding: 8px 10px;
+  background-color: var(--highlight-bg);
+  border-left: 3px solid var(--accent);
+}
+
+/* ---------------------------------------------------------------- sections */
+
+.section-header {
+  padding: 16px;
+}
+
+.section-header p {
+  margin-bottom: 0;
+}
+
+/* ---------------------------------------------------------------- papers */
+
+.papers {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.paper,
+.misc-row {
+  display: grid;
+  grid-template-columns: 192px minmax(0, 1fr);
+  align-items: center;
+}
+
+.paper-media,
+.misc-badge {
+  padding: 16px;
+}
+
+.misc-badge {
+  text-align: center;
+  align-self: start;
+}
+
+.paper-media img {
+  width: 160px;
+  height: 160px;
+  display: block;
+}
+
+.paper-info,
+.misc-links {
+  padding: 8px;
+}
+
+.papertitle {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.paper-links,
+.paper-meta {
+  color: var(--text-muted);
+}
+
+.paper-authors strong {
+  white-space: nowrap;
+}
+
+.award {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.review-status {
+  font-weight: 700;
+}
+
+.paper-desc {
+  margin: 12px 0 0;
+}
+
+/* ---------------------------------------------------------------- misc rows */
+
+.misc {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.colored-box {
+  color: var(--text);
+  padding: 20px 14px;
+  width: 160px;
+  display: inline-block;
+  border-radius: 10px;
+}
+
+.colored-box h2 {
+  font-size: 19px;
+}
+
+.misc-links > div {
+  margin-bottom: 8px;
+}
+
+.misc-links > div:last-child {
+  margin-bottom: 0;
+}
+
+.misc-links .when {
+  color: var(--text-muted);
+}
+
+.misc-links .detail {
+  display: block;
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+/* ---------------------------------------------------------------- footer */
+
+.site-footer {
+  text-align: right;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-top: 18px;
+  padding: 0 16px;
+}
+
+/* ---------------------------------------------------------------- mobile */
+
+@media (max-width: 640px) {
+  .page {
+    padding: 0;
+  }
+
+  .bio {
+    flex-direction: column-reverse;
+  }
+
+  .bio-text {
+    width: 100%;
+    padding: 8px 16px;
+  }
+
+  .bio-photo {
+    width: 100%;
+    padding: 20px 16px 0;
+    text-align: center;
+  }
+
+  .bio-photo img {
+    width: 148px;
+    margin: 0 auto;
+  }
+
+  .name {
+    padding-top: 8px;
+    font-size: 29px;
+  }
+
+  .paper,
+  .misc-row {
+    grid-template-columns: 124px minmax(0, 1fr);
+  }
+
+  .paper-media,
+  .misc-badge {
+    padding: 12px 8px 12px 12px;
+  }
+
+  .paper-info,
+  .misc-links {
+    padding: 10px 12px 10px 6px;
+  }
+
+  .paper-media img {
+    width: 104px;
+    height: 104px;
+  }
+
+  .colored-box {
+    padding: 12px 8px;
+    width: 104px;
+  }
+
+  .colored-box h2 {
+    font-size: 15px;
+  }
+}

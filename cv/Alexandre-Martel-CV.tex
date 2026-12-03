@@ -1,0 +1,204 @@
+% Alexandre Martel -- academic CV
+% Build: tectonic Alexandre-Martel-CV.tex   (or pdflatex, or Overleaf)
+% The website links to ../data/Alexandre-Martel-CV.pdf: copy the compiled PDF there.
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{XCharter}
+\usepackage[a4paper,top=1.6cm,bottom=1.6cm,left=1.9cm,right=1.9cm]{geometry}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{needspace}
+\usepackage{xcolor}
+\usepackage{hyperref}
+
+\definecolor{accent}{HTML}{1A4D8F}
+\hypersetup{
+  colorlinks=true, urlcolor=accent, linkcolor=accent,
+  pdftitle={Alexandre Martel -- Curriculum Vitae}, pdfauthor={Alexandre Martel}
+}
+
+\setlength{\parindent}{0pt}
+\pagestyle{plain}
+
+\titleformat{\section}{\large\scshape\color{accent}}{}{0em}{}[{\color{accent}\titlerule}]
+\titlespacing*{\section}{0pt}{0.8em}{0.45em}
+
+\setlist[itemize]{leftmargin=1.1em, itemsep=1pt, topsep=2pt, parsep=0pt, label={\small\textbullet}}
+
+% \entry{title}{dates}{subtitle}{place}  -- kept together with the next lines
+\newcommand{\entry}[4]{%
+  \needspace{4\baselineskip}%
+  \textbf{#1}\hfill #2\par
+  \textit{#3}\hfill \textit{#4}\par}
+% \entryshort{title}{dates}
+\newcommand{\entryshort}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\advisor}[1]{{\small Advisor: #1}\par}
+\newcommand{\advisors}[1]{{\small Advisors: #1}\par}
+\newcommand{\supervisor}[1]{{\small Supervisor: #1}\par}
+\newcommand{\detail}[1]{{\small #1}\par}
+\newcommand{\gap}{\vspace{0.45em}}
+
+\begin{document}
+
+% ------------------------------------------------------------------ header
+\begin{center}
+  {\LARGE\scshape Alexandre Martel}\par\vspace{5pt}
+  {\small
+  \href{mailto:alexandre.martel@polytechnique.edu}{alexandre.martel@polytechnique.edu}
+  \enspace$\cdot$\enspace
+  % Update if the repository is renamed to alexandre-martel.github.io
+  \href{https://alexandre-martel.github.io/research-portfolio/}{alexandre-martel.github.io/research-portfolio}\par
+  \href{https://github.com/alexandre-martel}{github.com/alexandre-martel}
+  \enspace$\cdot$\enspace
+  \href{https://www.linkedin.com/in/alexandre-martel-/}{linkedin.com/in/alexandre-martel-}\par}
+\end{center}
+
+\vspace{1pt}
+\textbf{Research interests.} Reinforcement learning, robot learning and policy distillation, imitation learning, reinforcement learning for large language models, efficient LLM training and inference.
+
+% ------------------------------------------------------------------ education
+\section{Education}
+
+\entry{École Polytechnique (Institut Polytechnique de Paris)}{2026 -- present}
+      {MSc in Applied Mathematics and Data Science}{Palaiseau, France}
+\begin{itemize}
+  \item Major in reinforcement learning. Coursework: MCMC, online and sequential learning (multi-armed bandits), reinforcement learning, stochastic approximation.
+\end{itemize}
+\gap
+
+\entry{University of Lille}{2025 -- 2026}
+      {MSc in Probability and Statistics (double degree with Centrale Lille)}{Lille, France}
+\begin{itemize}
+  \item Coursework: Itô calculus, Monte Carlo methods, Bayesian statistics. Master's thesis with LexiFi.
+\end{itemize}
+\gap
+
+\entry{École Centrale de Lille}{2023 -- 2026}
+      {Diplôme d'Ingénieur (MSc) in Applied Mathematics and Artificial Intelligence}{Lille, France}
+\begin{itemize}
+  \item GPA: 3.86/4.0 (ranked in the top 2026 class).
+  \item Coursework: probability and statistics, convex optimization, machine learning theory, deep learning, reinforcement learning.
+\end{itemize}
+\gap
+
+\entry{Lycée Charlemagne}{2021 -- 2023}
+      {Classes Préparatoires aux Grandes Écoles, Mathematics and Physics}{Paris, France}
+\begin{itemize}
+  \item Two-year program for the Grandes Écoles entrance exams. GPA: 4.0/4.0. Coursework: topology, linear algebra, functional analysis, thermodynamics, electromagnetism, quantum mechanics.
+\end{itemize}
+
+% ------------------------------------------------------------------ publications
+\section{Publications and Thesis}
+
+\begin{itemize}[label={}, leftmargin=0pt, itemsep=4pt]
+  \item \textbf{A. Martel}, R. Slama-Salmi, A. Furno.
+        ``Dynamic Multi-Line Bus Allocation Under Demand Surges in Multi-Modal Environments: A Deep Reinforcement Learning Approach.''
+        \textit{Under review at Transportation Research Part C: Emerging Technologies.}
+  \item \textbf{A. Martel}.
+        ``Robust Bayesian Joint SPX/VIX Neural SLV Calibration.''
+        Master's thesis, University of Lille and LexiFi, 2026. \textit{Best Research Thesis of the cohort.}
+        Available upon request (LexiFi data redacted).
+\end{itemize}
+
+% ------------------------------------------------------------------ research
+\section{Research Experience}
+
+\entry{Deep Reinforcement Learning for Public Transport}{2025 -- present}
+      {Université Gustave Eiffel, E-Mobility Laboratory}{France}
+\advisors{Dr.\ Rim Slama-Salmi and Dr.\ Angelo Furno}
+\begin{itemize}
+  \item Developed off-policy deep reinforcement learning methods to dynamically reallocate a bus fleet across several lines under demand surges in multi-modal transport networks.
+  \item First-authored paper under review at \textit{Transportation Research Part C}.
+\end{itemize}
+\gap
+
+\entry{Bayesian Neural SDEs for Joint SPX/VIX Calibration}{2025 -- 2026}
+      {Master's thesis, University of Lille and LexiFi}{Lille, France}
+\advisors{Olivier Pradère (LexiFi) and Prof.\ Ciprian Tudor (University of Lille)}
+\begin{itemize}
+  \item Calibrated a neural stochastic-local-volatility model jointly to SPX and VIX derivatives, sampling its weights from a posterior with preconditioned Langevin dynamics to quantify calibration uncertainty.
+  \item Validated on a synthetic Heston market, including out-of-sample exotic options, and on real market data, where it fits the VIX futures and options that a Heston benchmark misses.
+\end{itemize}
+\gap
+
+\entry{Cooperative Multi-Agent Reinforcement Learning}{Mar -- Aug 2025}
+      {Research semester, Tohoku University, Yamada Laboratory}{Sendai, Japan}
+\advisor{Prof.\ Michael Zeilewsky}
+\begin{itemize}
+  \item Trained a swarm of cooperating RL agents for a competition modeled on Lux AI Season 3.
+\end{itemize}
+\gap
+
+\entry{Cellular Automata for Crowd Dynamics}{2021 -- 2023}
+      {Undergraduate research project (TIPE), Lycée Charlemagne and CNRS}{Paris, France}
+\advisor{Dr.\ Alexandre Nicolas (CNRS)}
+\begin{itemize}
+  \item Modeled pedestrian crowds with cellular automata and measured real congestion during the Fête des Lumières in Lyon with a CNRS experimental setup.
+\end{itemize}
+
+% ------------------------------------------------------------------ industry
+\section{Industry Experience}
+
+{\small\textit{Proprietary work: code and data are not public; happy to discuss on request.}}\par\vspace{0.35em}
+
+\entry{LLM Inference Research Engineer, Less Compute}{Oct 2026 -- present}
+      {Serving tensor-network-compressed LLMs}{Remote (Singapore)}
+\begin{itemize}
+  \item With the Tensor Learning Team of Dr.\ Qibin Zhao at RIKEN AIP (Japan), which compresses LLMs with block tensor-train and block tensor-ring decompositions.
+  \item Studied these decompositions; adapting CUDA kernels to serve the compressed models efficiently.
+\end{itemize}
+\gap
+
+\entry{RL Engineer (freelance), \href{https://roboteur.de/}{Roboteur}}{Aug 2026 -- present}
+      {Robot learning: RL teachers and VLA distillation}{Remote (Germany)}
+\supervisor{Andreas Koft}
+\begin{itemize}
+  \item Training reinforcement learning teacher policies in simulation (SAPIEN/ManiSkill) and distilling them into vision-language-action (VLA) student policies; studying interactive imitation such as DAgger.
+  \item Built the simulation environment, the observation and action interface shared by the RL and VLA policies, and the synthetic data generation pipeline.
+\end{itemize}
+\gap
+
+\entry{AI Engineer, Research and Development}{Sep 2025 -- Oct 2026}
+      {Equans (Bouygues group), SLS AI team}{Paris, France}
+\begin{itemize}
+  \item Led the R\&D side of internal projects designed for 80,000 employees, including a small language model serving engine and a real-time computer vision system detecting weld defects in boilers and nuclear reactors. \href{https://zenodo.org/records/22831271}{Technical report}.
+\end{itemize}
+
+% ------------------------------------------------------------------ teaching
+\section{Teaching}
+
+\entry{Teaching Assistant, ENSAE Paris (Institut Polytechnique de Paris)}{Sep 2026 -- present}
+      {Introduction to Python and Computer Science; Python for Data Science (BSc in Statistics)}{}
+
+% ------------------------------------------------------------------ honors
+\section{Honors and Awards}
+
+\entryshort{1st Place, PyTorch \texttimes{} GPU MODE Hackathon{\normalfont, LLM training and GPU optimization}}{2026}
+\entryshort{Best Research Thesis of the cohort, University of Lille}{2026}
+
+% ------------------------------------------------------------------ service
+\section{Service and Outreach}
+
+\entry{Regional Organizer, TFJM\textsuperscript{2}, French Tournament of Young Mathematicians}{2025 -- 2026}
+      {Northern France edition}{}
+\begin{itemize}
+  \item Organized a research-style competition where high-school students tackle open problems and defend their results in debates; secured the venue and sponsors, designed the national poster.
+\end{itemize}
+\gap
+
+\entry{Student Representative, Board of Directors, Centrale Lille Institut}{2023 -- 2025}
+      {Voted on the 2025--2030 budget; led the student side of the Disciplinary Committee}{}
+
+% ------------------------------------------------------------------ skills
+\section{Skills}
+
+\textbf{Languages:} French (native), English (TOEFL 100/120), Spanish (intermediate), Japanese (basic).\par
+\textbf{Programming:} Python, C++, SQL.\quad
+\textbf{ML and systems:} PyTorch, JAX, Triton, CUDA, vLLM, distributed systems.\quad
+\textbf{Robotics:} SAPIEN, ManiSkill.\par
+
+\end{document}

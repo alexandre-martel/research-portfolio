@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+<rect x="0.5" y="0.5" width="159" height="159" fill="#FAF8F4" stroke="#E4E1DA"/>
+<defs><marker id="ra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#53565A"/></marker><marker id="rb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1772D0"/></marker></defs>
+<line x1="14" y1="86" x2="146" y2="86" stroke="#53565A" stroke-width="2"/>
+<path d="M128,24 L104,70 M128,24 L124,74" stroke="#1772D0" stroke-width="1" stroke-dasharray="3 2" fill="none" opacity="0.8"/>
+<rect x="120" y="14" width="18" height="12" rx="2" fill="#1772D0"/>
+<circle cx="129" cy="20" r="3.2" fill="#fff"/>
+<rect x="102" y="72" width="14" height="14" fill="#E08A2C" stroke="#fff" stroke-width="1"/>
+<rect x="30" y="76" width="24" height="10" rx="2" fill="#53565A"/>
+<polyline points="42,76 62,40 100,52" fill="none" stroke="#53565A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="42" cy="76" r="4" fill="#fff" stroke="#53565A" stroke-width="2"/>
+<circle cx="62" cy="40" r="4" fill="#fff" stroke="#53565A" stroke-width="2"/>
+<circle cx="100" cy="52" r="4" fill="#fff" stroke="#53565A" stroke-width="2"/>
+<path d="M100,56 L100,62 M95,62 L105,62 M95,62 L95,69 M105,62 L105,69" stroke="#53565A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+<rect x="10" y="104" width="62" height="26" rx="4" fill="#fff" stroke="#53565A" stroke-width="1.5"/>
+<text x="41" y="121" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#53565A">RL teacher</text>
+<rect x="88" y="104" width="62" height="26" rx="4" fill="#1772D0"/>
+<text x="119" y="121" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#fff">VLA student</text>
+<line x1="73" y1="114" x2="86" y2="114" stroke="#53565A" stroke-width="1.8" marker-end="url(#ra)"/>
+<path d="M119,131 C119,152 41,152 41,133" fill="none" stroke="#1772D0" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#rb)"/>
+</svg>
